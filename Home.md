@@ -7,13 +7,21 @@ Welcome to the Taller-PyConEs-2015 wiki!
 ##Parte I: Presentación y descripción (20-30 minutos)
 
 Tiempo | Actividad
+
 -- | --
+
 2 - 5 min | Presentación de los ponentes y del tema.
+
 5 min | ¿Qué es un algoritmo genético?
+
 1 - 3 min | Ejemplo
+
 5 min | ¿Qué es un sistema complejo?
+
 1 - 3 min | Ejemplo
+
 5 min | El dilema exploración - explotación, feedback positivo y negativo
+
 1 - 3 min | Ejemplo
 
 ##Intermedio: ¡Carrera de coches! (10 minutos)
@@ -22,9 +30,13 @@ Minijuego para demostrar la potencia de este tipo de algoritmos. Los participant
 ##Parte II: Presentación de la actividad (20 - 30 minutos)
 
 Tiempo | Actividad
+
 -- | --
+
 10 min | Presentación de las herramientas y bibliotecas que se van a utilizar.
+
 10 - 15 min | Proposición de problemas para resolver con A.G. y/o S.C.
+
 0 - 5 min | Dudas y preguntas
 
 ##Parte III: Desarrollo de la actividad (60 - 90 minutos)
@@ -33,9 +45,13 @@ Los participantes en el taller dispondrán de tiempo para intentar resolver los 
 ##Parte IV: Análisis
 
 Tiempo | Actividad
+
 -- | --
+
 5 min | Recopilación de resultados
+
 10 min | Discusión y comparación de los resultados, gráficas
+
 0 - 10 min | Dudas y preguntas
 
 
