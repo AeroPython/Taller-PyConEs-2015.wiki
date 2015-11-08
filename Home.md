@@ -56,10 +56,9 @@ Tiempo | Actividad
 
 
 
-Propuesta de organización:
+##Propuesta de organización:
 
-* Carpeta - Teoría
-    * Notebooks teoría
+* Notebook teoría
 
 * Carpeta - Ejercicios
     * Carpeta ejercicio 1
